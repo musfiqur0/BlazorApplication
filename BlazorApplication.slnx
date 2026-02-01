@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="BlazorServer/BlazorServer.csproj" />
+  <Project Path="BlazorWebAssembly/BlazorWebAssembly.csproj" Id="2498452c-e82c-423f-8f0d-492195e7e1d6" />
 </Solution>
